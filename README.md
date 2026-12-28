@@ -20,7 +20,7 @@ The player controls a Spartan warrior on a unique mission:
 ## 🛠 Initialization & Setup
 ```bash
 # Clone the repository
-git clone https://github.com/pedroandreou/Spartan-Warrior-Desktop-App.git
+git clone https://github.com/pedroandreou/spartan-warrior-desktop-app.git
 ```
 
 ## 🚀 Building and Running
